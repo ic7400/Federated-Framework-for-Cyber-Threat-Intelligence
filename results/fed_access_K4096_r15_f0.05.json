@@ -1,0 +1,743 @@
+{
+  "config": {
+    "source": "access",
+    "sites": [
+      "cup",
+      "insect",
+      "onion",
+      "spiral"
+    ],
+    "K": 4096,
+    "rounds": 15,
+    "local_epochs": 1,
+    "train_frac": 0.05,
+    "val_frac": 0.1,
+    "seed": 42,
+    "methods": [
+      "local",
+      "central",
+      "fed"
+    ],
+    "cold_start": null,
+    "tag": null
+  },
+  "round_val_loss": [
+    7.021452903747559,
+    6.08843469619751,
+    5.511314392089844,
+    4.9649457931518555,
+    4.426504135131836,
+    3.9475278854370117,
+    3.527827262878418,
+    3.1916825771331787,
+    2.9425668716430664,
+    2.773505449295044,
+    2.6558549404144287,
+    2.5801913738250732,
+    2.5080337524414062,
+    2.458390712738037,
+    2.416437864303589
+  ],
+  "results": {
+    "local": {
+      "cup": {
+        "max": {
+          "threshold": 8.03006362915039,
+          "threshold_reliable": true,
+          "n_val": 708,
+          "fpr": 0.00988700520247221,
+          "n_attack": 339,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "nikto": {
+              "windows": 316,
+              "flagged": 316
+            },
+            "hydra": {
+              "windows": 21,
+              "flagged": 21
+            },
+            "upload": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 1
+            }
+          }
+        },
+        "mean": {
+          "threshold": 3.258124351501465,
+          "threshold_reliable": true,
+          "n_val": 708,
+          "fpr": 0.005649717524647713,
+          "n_attack": 339,
+          "recall": 0.9970501661300659,
+          "auroc": 0.9987084269523621,
+          "per_type": {
+            "nikto": {
+              "windows": 316,
+              "flagged": 316
+            },
+            "hydra": {
+              "windows": 21,
+              "flagged": 21
+            },
+            "upload": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 0
+            }
+          }
+        }
+      },
+      "insect": {
+        "max": {
+          "threshold": 7.552701950073242,
+          "threshold_reliable": true,
+          "n_val": 811,
+          "fpr": 0.014796547591686249,
+          "n_attack": 349,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "nikto": {
+              "windows": 334,
+              "flagged": 334
+            },
+            "hydra": {
+              "windows": 12,
+              "flagged": 12
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 2
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 1
+            }
+          }
+        },
+        "mean": {
+          "threshold": 3.6494667530059814,
+          "threshold_reliable": true,
+          "n_val": 811,
+          "fpr": 0.003699136897921562,
+          "n_attack": 349,
+          "recall": 0.9885386824607849,
+          "auroc": 0.9948840737342834,
+          "per_type": {
+            "nikto": {
+              "windows": 334,
+              "flagged": 332
+            },
+            "hydra": {
+              "windows": 12,
+              "flagged": 12
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 1
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 0
+            }
+          }
+        }
+      },
+      "onion": {
+        "max": {
+          "threshold": 6.536538124084473,
+          "threshold_reliable": true,
+          "n_val": 377,
+          "fpr": 0.010610079392790794,
+          "n_attack": 324,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "nikto": {
+              "windows": 316,
+              "flagged": 316
+            },
+            "hydra": {
+              "windows": 6,
+              "flagged": 6
+            },
+            "upload": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 1
+            }
+          }
+        },
+        "mean": {
+          "threshold": 3.6776583194732666,
+          "threshold_reliable": true,
+          "n_val": 377,
+          "fpr": 0.010610079392790794,
+          "n_attack": 324,
+          "recall": 0.9969135522842407,
+          "auroc": 0.9986082315444946,
+          "per_type": {
+            "nikto": {
+              "windows": 316,
+              "flagged": 316
+            },
+            "hydra": {
+              "windows": 6,
+              "flagged": 6
+            },
+            "upload": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 0
+            }
+          }
+        }
+      },
+      "spiral": {
+        "max": {
+          "threshold": 7.590764999389648,
+          "threshold_reliable": true,
+          "n_val": 464,
+          "fpr": 0.03017241321504116,
+          "n_attack": 364,
+          "recall": 0.9972527623176575,
+          "auroc": 0.9999170899391174,
+          "per_type": {
+            "nikto": {
+              "windows": 338,
+              "flagged": 338
+            },
+            "hydra": {
+              "windows": 24,
+              "flagged": 23
+            },
+            "upload": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 1
+            }
+          }
+        },
+        "mean": {
+          "threshold": 3.6213090419769287,
+          "threshold_reliable": true,
+          "n_val": 464,
+          "fpr": 0.004310344811528921,
+          "n_attack": 364,
+          "recall": 0.9780219793319702,
+          "auroc": 0.9917759895324707,
+          "per_type": {
+            "nikto": {
+              "windows": 338,
+              "flagged": 334
+            },
+            "hydra": {
+              "windows": 24,
+              "flagged": 21
+            },
+            "upload": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 0
+            }
+          }
+        }
+      }
+    },
+    "central": {
+      "cup": {
+        "max": {
+          "threshold": 7.323695182800293,
+          "threshold_reliable": true,
+          "n_val": 708,
+          "fpr": 0.0028248587623238564,
+          "n_attack": 339,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "nikto": {
+              "windows": 316,
+              "flagged": 316
+            },
+            "hydra": {
+              "windows": 21,
+              "flagged": 21
+            },
+            "upload": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 1
+            }
+          }
+        },
+        "mean": {
+          "threshold": 2.9372706413269043,
+          "threshold_reliable": true,
+          "n_val": 708,
+          "fpr": 0.0,
+          "n_attack": 339,
+          "recall": 0.9970501661300659,
+          "auroc": 0.9995458722114563,
+          "per_type": {
+            "nikto": {
+              "windows": 316,
+              "flagged": 316
+            },
+            "hydra": {
+              "windows": 21,
+              "flagged": 21
+            },
+            "upload": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 0
+            }
+          }
+        }
+      },
+      "insect": {
+        "max": {
+          "threshold": 7.457181930541992,
+          "threshold_reliable": true,
+          "n_val": 811,
+          "fpr": 0.002466091187670827,
+          "n_attack": 349,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "nikto": {
+              "windows": 334,
+              "flagged": 334
+            },
+            "hydra": {
+              "windows": 12,
+              "flagged": 12
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 2
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 1
+            }
+          }
+        },
+        "mean": {
+          "threshold": 3.2604870796203613,
+          "threshold_reliable": true,
+          "n_val": 811,
+          "fpr": 0.0,
+          "n_attack": 349,
+          "recall": 0.9914039969444275,
+          "auroc": 0.9953716397285461,
+          "per_type": {
+            "nikto": {
+              "windows": 334,
+              "flagged": 332
+            },
+            "hydra": {
+              "windows": 12,
+              "flagged": 12
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 2
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 0
+            }
+          }
+        }
+      },
+      "onion": {
+        "max": {
+          "threshold": 7.2306294441223145,
+          "threshold_reliable": true,
+          "n_val": 377,
+          "fpr": 0.0,
+          "n_attack": 324,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "nikto": {
+              "windows": 316,
+              "flagged": 316
+            },
+            "hydra": {
+              "windows": 6,
+              "flagged": 6
+            },
+            "upload": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 1
+            }
+          }
+        },
+        "mean": {
+          "threshold": 2.84256649017334,
+          "threshold_reliable": true,
+          "n_val": 377,
+          "fpr": 0.0,
+          "n_attack": 324,
+          "recall": 0.9969135522842407,
+          "auroc": 0.9997462034225464,
+          "per_type": {
+            "nikto": {
+              "windows": 316,
+              "flagged": 316
+            },
+            "hydra": {
+              "windows": 6,
+              "flagged": 6
+            },
+            "upload": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 0
+            }
+          }
+        }
+      },
+      "spiral": {
+        "max": {
+          "threshold": 7.707620620727539,
+          "threshold_reliable": true,
+          "n_val": 464,
+          "fpr": 0.0,
+          "n_attack": 364,
+          "recall": 0.9972527623176575,
+          "auroc": 0.9998401403427124,
+          "per_type": {
+            "nikto": {
+              "windows": 338,
+              "flagged": 338
+            },
+            "hydra": {
+              "windows": 24,
+              "flagged": 23
+            },
+            "upload": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 1
+            }
+          }
+        },
+        "mean": {
+          "threshold": 3.2667832374572754,
+          "threshold_reliable": true,
+          "n_val": 464,
+          "fpr": 0.0,
+          "n_attack": 364,
+          "recall": 0.9780219793319702,
+          "auroc": 0.993800938129425,
+          "per_type": {
+            "nikto": {
+              "windows": 338,
+              "flagged": 334
+            },
+            "hydra": {
+              "windows": 24,
+              "flagged": 21
+            },
+            "upload": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 0
+            }
+          }
+        }
+      }
+    },
+    "fed": {
+      "cup": {
+        "max": {
+          "threshold": 11.372701644897461,
+          "threshold_reliable": true,
+          "n_val": 708,
+          "fpr": 0.0014124293811619282,
+          "n_attack": 339,
+          "recall": 0.9941002726554871,
+          "auroc": 0.998650074005127,
+          "per_type": {
+            "nikto": {
+              "windows": 316,
+              "flagged": 315
+            },
+            "hydra": {
+              "windows": 21,
+              "flagged": 20
+            },
+            "upload": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 1
+            }
+          }
+        },
+        "mean": {
+          "threshold": 4.22398567199707,
+          "threshold_reliable": true,
+          "n_val": 708,
+          "fpr": 0.01836158148944378,
+          "n_attack": 339,
+          "recall": 0.9941002726554871,
+          "auroc": 0.9983333945274353,
+          "per_type": {
+            "nikto": {
+              "windows": 316,
+              "flagged": 315
+            },
+            "hydra": {
+              "windows": 21,
+              "flagged": 21
+            },
+            "upload": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 0
+            }
+          }
+        }
+      },
+      "insect": {
+        "max": {
+          "threshold": 9.302221298217773,
+          "threshold_reliable": true,
+          "n_val": 811,
+          "fpr": 0.0,
+          "n_attack": 349,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "nikto": {
+              "windows": 334,
+              "flagged": 334
+            },
+            "hydra": {
+              "windows": 12,
+              "flagged": 12
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 2
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 1
+            }
+          }
+        },
+        "mean": {
+          "threshold": 4.4539923667907715,
+          "threshold_reliable": true,
+          "n_val": 811,
+          "fpr": 0.012330456636846066,
+          "n_attack": 349,
+          "recall": 0.982807993888855,
+          "auroc": 0.997173547744751,
+          "per_type": {
+            "nikto": {
+              "windows": 334,
+              "flagged": 332
+            },
+            "hydra": {
+              "windows": 12,
+              "flagged": 11
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 0
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 0
+            }
+          }
+        }
+      },
+      "onion": {
+        "max": {
+          "threshold": 10.77803897857666,
+          "threshold_reliable": true,
+          "n_val": 377,
+          "fpr": 0.0,
+          "n_attack": 324,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "nikto": {
+              "windows": 316,
+              "flagged": 316
+            },
+            "hydra": {
+              "windows": 6,
+              "flagged": 6
+            },
+            "upload": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 1
+            }
+          }
+        },
+        "mean": {
+          "threshold": 3.857698917388916,
+          "threshold_reliable": true,
+          "n_val": 377,
+          "fpr": 0.01326259970664978,
+          "n_attack": 324,
+          "recall": 0.9969135522842407,
+          "auroc": 0.9992468357086182,
+          "per_type": {
+            "nikto": {
+              "windows": 316,
+              "flagged": 316
+            },
+            "hydra": {
+              "windows": 6,
+              "flagged": 6
+            },
+            "upload": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 0
+            }
+          }
+        }
+      },
+      "spiral": {
+        "max": {
+          "threshold": 16.310834884643555,
+          "threshold_reliable": true,
+          "n_val": 464,
+          "fpr": 0.0,
+          "n_attack": 364,
+          "recall": 0.0,
+          "auroc": 0.998727023601532,
+          "per_type": {
+            "nikto": {
+              "windows": 338,
+              "flagged": 0
+            },
+            "hydra": {
+              "windows": 24,
+              "flagged": 0
+            },
+            "upload": {
+              "windows": 1,
+              "flagged": 0
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 0
+            }
+          }
+        },
+        "mean": {
+          "threshold": 4.8725996017456055,
+          "threshold_reliable": true,
+          "n_val": 464,
+          "fpr": 0.01293103490024805,
+          "n_attack": 364,
+          "recall": 0.9780219793319702,
+          "auroc": 0.991995096206665,
+          "per_type": {
+            "nikto": {
+              "windows": 338,
+              "flagged": 334
+            },
+            "hydra": {
+              "windows": 24,
+              "flagged": 21
+            },
+            "upload": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "mail-curl": {
+              "windows": 1,
+              "flagged": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "sites": {
+    "cup": {
+      "train": 318,
+      "val": 708,
+      "attack": 339
+    },
+    "insect": {
+      "train": 364,
+      "val": 811,
+      "attack": 349
+    },
+    "onion": {
+      "train": 169,
+      "val": 377,
+      "attack": 324
+    },
+    "spiral": {
+      "train": 208,
+      "val": 464,
+      "attack": 364
+    }
+  }
+}

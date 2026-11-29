@@ -1,0 +1,50 @@
+{
+  "latency": {
+    "autoencoder_ms": 5.487,
+    "classifier_ms": 0.248,
+    "slm_ms": 31.445,
+    "soar_ms": 1.904,
+    "fast_path_ms": 5.735,
+    "full_pipeline_ms": 39.084
+  },
+  "batching_throughput": {
+    "B_1": {
+      "batch_size": 1,
+      "latency_ms_per_batch": 4.8,
+      "windows_per_sec": 208.2,
+      "logs_per_sec": 4164.0
+    },
+    "B_16": {
+      "batch_size": 16,
+      "latency_ms_per_batch": 12.08,
+      "windows_per_sec": 1324.0,
+      "logs_per_sec": 26480.0
+    },
+    "B_64": {
+      "batch_size": 64,
+      "latency_ms_per_batch": 28.11,
+      "windows_per_sec": 2276.4,
+      "logs_per_sec": 45529.0
+    },
+    "B_128": {
+      "batch_size": 128,
+      "latency_ms_per_batch": 51.87,
+      "windows_per_sec": 2467.6,
+      "logs_per_sec": 49351.0
+    },
+    "B_256": {
+      "batch_size": 256,
+      "latency_ms_per_batch": 95.49,
+      "windows_per_sec": 2680.8,
+      "logs_per_sec": 53616.0
+    }
+  },
+  "communication": {
+    "autoencoder_params": 701344,
+    "autoencoder_size_mb": 2.68,
+    "classifier_params": 131396,
+    "classifier_size_mb": 0.5,
+    "ae_round_comm_mb": 5.35,
+    "ae_total_comm_mb": 80.26
+  }
+}

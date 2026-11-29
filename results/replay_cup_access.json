@@ -1,0 +1,263 @@
+{
+  "stats": {
+    "total": 8,
+    "flagged": 4,
+    "clean": 4,
+    "true_positives": 4,
+    "false_positives": 0,
+    "true_negatives": 4,
+    "false_negatives": 0,
+    "classes": {
+      "Benign (False Alarm)": 0,
+      "Reconnaissance": 3,
+      "Credential Attack": 1,
+      "Exploit / Webshell": 0,
+      "Unknown / Abstained": 0
+    },
+    "slm_routed": 0
+  },
+  "incidents": [
+    {
+      "incident_id": "INC-CUP-118240",
+      "timestamp": "2026-11-25T07:43:36.175950Z",
+      "organization": "cup",
+      "source": "access",
+      "window_range": {
+        "start_line": 118240,
+        "end_line": 118260
+      },
+      "anomaly_score": 11.6428,
+      "threshold": 2.7806,
+      "triage_class": "Reconnaissance",
+      "severity": "MEDIUM",
+      "entities": {
+        "attacker_ips": [
+          "192.168.10.238"
+        ],
+        "target_users": [],
+        "accessed_uris": [
+          "/%00/",
+          "/3rdparty/phpMyAdmin/export.php",
+          "/3rdparty/phpmyadmin/export.php",
+          "/admin/db.php",
+          "/data/member_log.txt",
+          "/data/userlog/log.txt",
+          "/dcforum/dcforum.cgi",
+          "/debug/showproc",
+          "/iissamples/exair/search/advsearch.asp",
+          "/internal.sws",
+          "/isqlplus",
+          "/phpMyAdmin/export.php",
+          "/phpmyadmin/export.php",
+          "/pma/export.php",
+          "/site/eg/source.asp",
+          "/userlog.php",
+          "/~nobody/etc/passwd"
+        ]
+      },
+      "explanation": {
+        "site": "cup",
+        "source": "access",
+        "triage_category": "Reconnaissance",
+        "threat_hypothesis": "The window exhibits anomalous behavioral patterns consistent with Active Scanning (T1595). Suspect events highlight interactions involving passwd, script.*alert, 400.",
+        "mitre_technique": "T1595",
+        "mitre_technique_name": "Active Scanning",
+        "mitre_tactic": "Reconnaissance",
+        "all_matched_techniques": [
+          "T1595"
+        ],
+        "suspect_log_lines": [
+          "192.168.10.238 - - [04/Mar/2020:19:18:40 +0000] \"GET /debug/showproc?proc===<script>alert('Vulnerable');</script> HTTP/1.1\" 400 0 \"-\" \"-\"",
+          "192.168.10.238 - - [04/Mar/2020:19:18:40 +0000] \"GET /site/eg/source.asp HTTP/1.1\" 400 0 \"-\" \"-\"",
+          "192.168.10.238 - - [04/Mar/2020:19:18:40 +0000] \"GET /3rdparty/phpMyAdmin/export.php?what=../../../../../../../../../../../../etc/passwd%00 HTTP/1.1\" 400 0 \"-\" \"-\""
+        ],
+        "engine": "Local Knowledge Engine (Offline Mode)"
+      },
+      "dry_run_playbook": [
+        "# --- Phase 1: Network Containment ---",
+        "iptables -A INPUT -s 192.168.10.238 -j DROP",
+        "ufw insert 1 deny from 192.168.10.238 to any comment 'FedSec-AI Auto-Block'"
+      ],
+      "status": "CONTAINMENT_RECOMMENDED"
+    },
+    {
+      "incident_id": "INC-CUP-115680",
+      "timestamp": "2026-11-25T07:43:36.446936Z",
+      "organization": "cup",
+      "source": "access",
+      "window_range": {
+        "start_line": 115680,
+        "end_line": 115700
+      },
+      "anomaly_score": 11.6428,
+      "threshold": 2.7806,
+      "triage_class": "Reconnaissance",
+      "severity": "MEDIUM",
+      "entities": {
+        "attacker_ips": [
+          "192.168.10.238"
+        ],
+        "target_users": [],
+        "accessed_uris": [
+          "/",
+          "/SoundBridgeStatus.html",
+          "/cab/top.shtml",
+          "/eng/start/StatPtrGen.htm",
+          "/favicon.ico",
+          "/hmstat.htm",
+          "/home.asp",
+          "/hp/device/this.LCDispatcher",
+          "/index.asp",
+          "/index.aspx",
+          "/junk988.aspx",
+          "/junk999.asp",
+          "/login.asp"
+        ]
+      },
+      "explanation": {
+        "site": "cup",
+        "source": "access",
+        "triage_category": "Reconnaissance",
+        "threat_hypothesis": "The window exhibits anomalous behavioral patterns consistent with Active Scanning (T1595). Suspect events highlight interactions involving 400.",
+        "mitre_technique": "T1595",
+        "mitre_technique_name": "Active Scanning",
+        "mitre_tactic": "Reconnaissance",
+        "all_matched_techniques": [
+          "T1595"
+        ],
+        "suspect_log_lines": [
+          "192.168.10.238 - - [04/Mar/2020:19:18:34 +0000] \"GET / HTTP/1.1\" 400 0 \"-\" \"-\"",
+          "192.168.10.238 - - [04/Mar/2020:19:18:34 +0000] \"GET /hp/device/this.LCDispatcher HTTP/1.1\" 400 0 \"-\" \"-\"",
+          "192.168.10.238 - - [04/Mar/2020:19:18:34 +0000] \"GET /hp/device/this.LCDispatcher HTTP/1.1\" 400 0 \"-\" \"-\""
+        ],
+        "engine": "Local Knowledge Engine (Offline Mode)"
+      },
+      "dry_run_playbook": [
+        "# --- Phase 1: Network Containment ---",
+        "iptables -A INPUT -s 192.168.10.238 -j DROP",
+        "ufw insert 1 deny from 192.168.10.238 to any comment 'FedSec-AI Auto-Block'"
+      ],
+      "status": "CONTAINMENT_RECOMMENDED"
+    },
+    {
+      "incident_id": "INC-CUP-122240",
+      "timestamp": "2026-11-25T07:43:36.697209Z",
+      "organization": "cup",
+      "source": "access",
+      "window_range": {
+        "start_line": 122240,
+        "end_line": 122260
+      },
+      "anomaly_score": 9.7526,
+      "threshold": 2.7806,
+      "triage_class": "Credential Attack",
+      "severity": "HIGH",
+      "entities": {
+        "attacker_ips": [
+          "192.168.10.190",
+          "192.168.10.238"
+        ],
+        "target_users": [],
+        "accessed_uris": [
+          "*",
+          "/imp/dynamic.php",
+          "/login.php",
+          "/services/portal/"
+        ]
+      },
+      "explanation": {
+        "site": "cup",
+        "source": "access",
+        "triage_category": "Credential Attack",
+        "threat_hypothesis": "The window exhibits anomalous behavioral patterns consistent with Brute Force (T1110). Suspect events highlight interactions involving hydra, login\\.php.",
+        "mitre_technique": "T1110",
+        "mitre_technique_name": "Brute Force",
+        "mitre_tactic": "Credential Access",
+        "all_matched_techniques": [
+          "T1110"
+        ],
+        "suspect_log_lines": [
+          "192.168.10.238 - - [04/Mar/2020:19:27:43 +0000] \"POST /login.php HTTP/1.0\" 200 6360 \"-\" \"Mozilla/5.0 (Hydra)\"",
+          "192.168.10.238 - - [04/Mar/2020:19:27:29 +0000] \"POST /login.php HTTP/1.0\" 200 280 \"-\" \"Mozilla/5.0 (Hydra)\"",
+          "192.168.10.238 - - [04/Mar/2020:19:27:43 +0000] \"POST /login.php HTTP/1.0\" 200 6360 \"-\" \"Mozilla/5.0 (Hydra)\""
+        ],
+        "engine": "Local Knowledge Engine (Offline Mode)"
+      },
+      "dry_run_playbook": [
+        "# --- Phase 1: Network Containment ---",
+        "iptables -A INPUT -s 192.168.10.190 -j DROP",
+        "ufw insert 1 deny from 192.168.10.190 to any comment 'FedSec-AI Auto-Block'",
+        "iptables -A INPUT -s 192.168.10.238 -j DROP",
+        "ufw insert 1 deny from 192.168.10.238 to any comment 'FedSec-AI Auto-Block'",
+        "\n# --- Phase 2: Identity & Credential Quarantine ---"
+      ],
+      "status": "CONTAINMENT_RECOMMENDED"
+    },
+    {
+      "incident_id": "INC-CUP-116580",
+      "timestamp": "2026-11-25T07:43:36.978683Z",
+      "organization": "cup",
+      "source": "access",
+      "window_range": {
+        "start_line": 116580,
+        "end_line": 116600
+      },
+      "anomaly_score": 11.6428,
+      "threshold": 2.7806,
+      "triage_class": "Reconnaissance",
+      "severity": "MEDIUM",
+      "entities": {
+        "attacker_ips": [
+          "192.168.10.238"
+        ],
+        "target_users": [],
+        "accessed_uris": [
+          "///",
+          "/admin/contextAdmin/contextAdmin.html",
+          "/affich.php",
+          "/cgis/wwwboard/wwwboard.cgi",
+          "/cgis/wwwboard/wwwboard.pl",
+          "/diapo.php",
+          "/doc",
+          "/doc/",
+          "/fcgi-bin/echo",
+          "/fcgi-bin/echo.exe",
+          "/fcgi-bin/echo2",
+          "/fcgi-bin/echo2.exe",
+          "/index.php",
+          "/mailman/admin/ml-name",
+          "/mailman/listinfo",
+          "/photo_album/apa_phpinclude.inc.php",
+          "/sitemap.xml",
+          "/usage/",
+          "/web/",
+          "/webalizer/"
+        ]
+      },
+      "explanation": {
+        "site": "cup",
+        "source": "access",
+        "triage_category": "Reconnaissance",
+        "threat_hypothesis": "The window exhibits anomalous behavioral patterns consistent with Active Scanning (T1595). Suspect events highlight interactions involving script.*alert, 400.",
+        "mitre_technique": "T1595",
+        "mitre_technique_name": "Active Scanning",
+        "mitre_tactic": "Reconnaissance",
+        "all_matched_techniques": [
+          "T1595"
+        ],
+        "suspect_log_lines": [
+          "192.168.10.238 - - [04/Mar/2020:19:18:36 +0000] \"GET /// HTTP/1.1\" 400 0 \"-\" \"-\"",
+          "192.168.10.238 - - [04/Mar/2020:19:18:36 +0000] \"GET /mailman/admin/ml-name?\\\\\\\"><script>alert('Vulnerable')</script>; HTTP/1.1\" 400 0 \"-\" \"-\"",
+          "192.168.10.238 - - [04/Mar/2020:19:18:36 +0000] \"GET /mailman/listinfo HTTP/1.1\" 400 0 \"-\" \"-\""
+        ],
+        "engine": "Local Knowledge Engine (Offline Mode)"
+      },
+      "dry_run_playbook": [
+        "# --- Phase 1: Network Containment ---",
+        "iptables -A INPUT -s 192.168.10.238 -j DROP",
+        "ufw insert 1 deny from 192.168.10.238 to any comment 'FedSec-AI Auto-Block'"
+      ],
+      "status": "CONTAINMENT_RECOMMENDED"
+    }
+  ]
+}

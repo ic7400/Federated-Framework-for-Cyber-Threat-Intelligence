@@ -1,0 +1,1419 @@
+{
+  "source": "access",
+  "clipping_bound_C": 2.5,
+  "rounds": 8,
+  "tested_sigmas": [
+    0.0,
+    0.005,
+    0.01,
+    0.02,
+    0.05,
+    0.1
+  ],
+  "sweep_results": {
+    "0.0": {
+      "sigma": 0.0,
+      "C": 2.5,
+      "mean_auroc": 0.9965,
+      "mean_fpr": 0.0127,
+      "mean_recall": 0.9844,
+      "status": "Robust",
+      "site_metrics": {
+        "cup": {
+          "max": {
+            "threshold": 9.134509086608887,
+            "threshold_reliable": true,
+            "n_val": 708,
+            "fpr": 0.0014124293811619282,
+            "n_attack": 339,
+            "recall": 1.0,
+            "auroc": 1.0,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 316
+              },
+              "hydra": {
+                "windows": 21,
+                "flagged": 21
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 1
+              }
+            }
+          },
+          "mean": {
+            "threshold": 4.448497772216797,
+            "threshold_reliable": true,
+            "n_val": 708,
+            "fpr": 0.015536722727119923,
+            "n_attack": 339,
+            "recall": 0.9941002726554871,
+            "auroc": 0.9980126023292542,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 315
+              },
+              "hydra": {
+                "windows": 21,
+                "flagged": 21
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        },
+        "spiral": {
+          "max": {
+            "threshold": 11.586917877197266,
+            "threshold_reliable": true,
+            "n_val": 464,
+            "fpr": 0.0,
+            "n_attack": 364,
+            "recall": 0.0,
+            "auroc": 0.9986855983734131,
+            "per_type": {
+              "nikto": {
+                "windows": 338,
+                "flagged": 0
+              },
+              "hydra": {
+                "windows": 24,
+                "flagged": 0
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          },
+          "mean": {
+            "threshold": 4.729426860809326,
+            "threshold_reliable": true,
+            "n_val": 464,
+            "fpr": 0.019396550953388214,
+            "n_attack": 364,
+            "recall": 0.9780219793319702,
+            "auroc": 0.9942508935928345,
+            "per_type": {
+              "nikto": {
+                "windows": 338,
+                "flagged": 334
+              },
+              "hydra": {
+                "windows": 24,
+                "flagged": 21
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        },
+        "insect": {
+          "max": {
+            "threshold": 11.197680473327637,
+            "threshold_reliable": true,
+            "n_val": 811,
+            "fpr": 0.0,
+            "n_attack": 349,
+            "recall": 0.0,
+            "auroc": 1.0,
+            "per_type": {
+              "nikto": {
+                "windows": 334,
+                "flagged": 0
+              },
+              "hydra": {
+                "windows": 12,
+                "flagged": 0
+              },
+              "upload": {
+                "windows": 2,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          },
+          "mean": {
+            "threshold": 8.152633666992188,
+            "threshold_reliable": true,
+            "n_val": 811,
+            "fpr": 0.0,
+            "n_attack": 349,
+            "recall": 0.9684813618659973,
+            "auroc": 0.9947816133499146,
+            "per_type": {
+              "nikto": {
+                "windows": 334,
+                "flagged": 329
+              },
+              "hydra": {
+                "windows": 12,
+                "flagged": 9
+              },
+              "upload": {
+                "windows": 2,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        },
+        "onion": {
+          "max": {
+            "threshold": 8.632837295532227,
+            "threshold_reliable": true,
+            "n_val": 377,
+            "fpr": 0.0,
+            "n_attack": 324,
+            "recall": 1.0,
+            "auroc": 1.0,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 316
+              },
+              "hydra": {
+                "windows": 6,
+                "flagged": 6
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 1
+              }
+            }
+          },
+          "mean": {
+            "threshold": 4.154010772705078,
+            "threshold_reliable": true,
+            "n_val": 377,
+            "fpr": 0.015915120020508766,
+            "n_attack": 324,
+            "recall": 0.9969135522842407,
+            "auroc": 0.9988374710083008,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 316
+              },
+              "hydra": {
+                "windows": 6,
+                "flagged": 6
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "0.005": {
+      "sigma": 0.005,
+      "C": 2.5,
+      "mean_auroc": 0.9965,
+      "mean_fpr": 0.0124,
+      "mean_recall": 0.9844,
+      "status": "Robust",
+      "site_metrics": {
+        "cup": {
+          "max": {
+            "threshold": 9.061173439025879,
+            "threshold_reliable": true,
+            "n_val": 708,
+            "fpr": 0.0014124293811619282,
+            "n_attack": 339,
+            "recall": 1.0,
+            "auroc": 1.0,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 316
+              },
+              "hydra": {
+                "windows": 21,
+                "flagged": 21
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 1
+              }
+            }
+          },
+          "mean": {
+            "threshold": 4.446445465087891,
+            "threshold_reliable": true,
+            "n_val": 708,
+            "fpr": 0.014124293811619282,
+            "n_attack": 339,
+            "recall": 0.9941002726554871,
+            "auroc": 0.9980542659759521,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 315
+              },
+              "hydra": {
+                "windows": 21,
+                "flagged": 21
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        },
+        "spiral": {
+          "max": {
+            "threshold": 11.379501342773438,
+            "threshold_reliable": true,
+            "n_val": 464,
+            "fpr": 0.0,
+            "n_attack": 364,
+            "recall": 0.0,
+            "auroc": 0.9986085891723633,
+            "per_type": {
+              "nikto": {
+                "windows": 338,
+                "flagged": 0
+              },
+              "hydra": {
+                "windows": 24,
+                "flagged": 0
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          },
+          "mean": {
+            "threshold": 4.722928047180176,
+            "threshold_reliable": true,
+            "n_val": 464,
+            "fpr": 0.019396550953388214,
+            "n_attack": 364,
+            "recall": 0.9780219793319702,
+            "auroc": 0.9945410490036011,
+            "per_type": {
+              "nikto": {
+                "windows": 338,
+                "flagged": 334
+              },
+              "hydra": {
+                "windows": 24,
+                "flagged": 21
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        },
+        "insect": {
+          "max": {
+            "threshold": 11.254816055297852,
+            "threshold_reliable": true,
+            "n_val": 811,
+            "fpr": 0.0,
+            "n_attack": 349,
+            "recall": 0.0,
+            "auroc": 1.0,
+            "per_type": {
+              "nikto": {
+                "windows": 334,
+                "flagged": 0
+              },
+              "hydra": {
+                "windows": 12,
+                "flagged": 0
+              },
+              "upload": {
+                "windows": 2,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          },
+          "mean": {
+            "threshold": 8.158611297607422,
+            "threshold_reliable": true,
+            "n_val": 811,
+            "fpr": 0.0,
+            "n_attack": 349,
+            "recall": 0.9684813618659973,
+            "auroc": 0.9947251081466675,
+            "per_type": {
+              "nikto": {
+                "windows": 334,
+                "flagged": 329
+              },
+              "hydra": {
+                "windows": 12,
+                "flagged": 9
+              },
+              "upload": {
+                "windows": 2,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        },
+        "onion": {
+          "max": {
+            "threshold": 8.524564743041992,
+            "threshold_reliable": true,
+            "n_val": 377,
+            "fpr": 0.0,
+            "n_attack": 324,
+            "recall": 1.0,
+            "auroc": 1.0,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 316
+              },
+              "hydra": {
+                "windows": 6,
+                "flagged": 6
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 1
+              }
+            }
+          },
+          "mean": {
+            "threshold": 4.149407386779785,
+            "threshold_reliable": true,
+            "n_val": 377,
+            "fpr": 0.015915120020508766,
+            "n_attack": 324,
+            "recall": 0.9969135522842407,
+            "auroc": 0.9988701939582825,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 316
+              },
+              "hydra": {
+                "windows": 6,
+                "flagged": 6
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "0.01": {
+      "sigma": 0.01,
+      "C": 2.5,
+      "mean_auroc": 0.9966,
+      "mean_fpr": 0.0137,
+      "mean_recall": 0.9851,
+      "status": "Robust",
+      "site_metrics": {
+        "cup": {
+          "max": {
+            "threshold": 9.442985534667969,
+            "threshold_reliable": true,
+            "n_val": 708,
+            "fpr": 0.0,
+            "n_attack": 339,
+            "recall": 1.0,
+            "auroc": 1.0,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 316
+              },
+              "hydra": {
+                "windows": 21,
+                "flagged": 21
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 1
+              }
+            }
+          },
+          "mean": {
+            "threshold": 4.511120319366455,
+            "threshold_reliable": true,
+            "n_val": 708,
+            "fpr": 0.016949152573943138,
+            "n_attack": 339,
+            "recall": 0.9941002726554871,
+            "auroc": 0.998025119304657,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 315
+              },
+              "hydra": {
+                "windows": 21,
+                "flagged": 21
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        },
+        "spiral": {
+          "max": {
+            "threshold": 11.157783508300781,
+            "threshold_reliable": true,
+            "n_val": 464,
+            "fpr": 0.0,
+            "n_attack": 364,
+            "recall": 0.0,
+            "auroc": 0.9982415437698364,
+            "per_type": {
+              "nikto": {
+                "windows": 338,
+                "flagged": 0
+              },
+              "hydra": {
+                "windows": 24,
+                "flagged": 0
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          },
+          "mean": {
+            "threshold": 4.687812805175781,
+            "threshold_reliable": true,
+            "n_val": 464,
+            "fpr": 0.019396550953388214,
+            "n_attack": 364,
+            "recall": 0.9807692170143127,
+            "auroc": 0.9949791431427002,
+            "per_type": {
+              "nikto": {
+                "windows": 338,
+                "flagged": 334
+              },
+              "hydra": {
+                "windows": 24,
+                "flagged": 22
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        },
+        "insect": {
+          "max": {
+            "threshold": 11.419512748718262,
+            "threshold_reliable": true,
+            "n_val": 811,
+            "fpr": 0.0,
+            "n_attack": 349,
+            "recall": 0.0,
+            "auroc": 1.0,
+            "per_type": {
+              "nikto": {
+                "windows": 334,
+                "flagged": 0
+              },
+              "hydra": {
+                "windows": 12,
+                "flagged": 0
+              },
+              "upload": {
+                "windows": 2,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          },
+          "mean": {
+            "threshold": 8.228548049926758,
+            "threshold_reliable": true,
+            "n_val": 811,
+            "fpr": 0.0,
+            "n_attack": 349,
+            "recall": 0.9684813618659973,
+            "auroc": 0.9946615099906921,
+            "per_type": {
+              "nikto": {
+                "windows": 334,
+                "flagged": 329
+              },
+              "hydra": {
+                "windows": 12,
+                "flagged": 9
+              },
+              "upload": {
+                "windows": 2,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        },
+        "onion": {
+          "max": {
+            "threshold": 8.973367691040039,
+            "threshold_reliable": true,
+            "n_val": 377,
+            "fpr": 0.0,
+            "n_attack": 324,
+            "recall": 1.0,
+            "auroc": 1.0,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 316
+              },
+              "hydra": {
+                "windows": 6,
+                "flagged": 6
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 1
+              }
+            }
+          },
+          "mean": {
+            "threshold": 4.221553802490234,
+            "threshold_reliable": true,
+            "n_val": 377,
+            "fpr": 0.018567638471722603,
+            "n_attack": 324,
+            "recall": 0.9969135522842407,
+            "auroc": 0.9987146854400635,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 316
+              },
+              "hydra": {
+                "windows": 6,
+                "flagged": 6
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "0.02": {
+      "sigma": 0.02,
+      "C": 2.5,
+      "mean_auroc": 0.9963,
+      "mean_fpr": 0.0099,
+      "mean_recall": 0.9844,
+      "status": "Robust",
+      "site_metrics": {
+        "cup": {
+          "max": {
+            "threshold": 8.396717071533203,
+            "threshold_reliable": true,
+            "n_val": 708,
+            "fpr": 0.0014124293811619282,
+            "n_attack": 339,
+            "recall": 1.0,
+            "auroc": 1.0,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 316
+              },
+              "hydra": {
+                "windows": 21,
+                "flagged": 21
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 1
+              }
+            }
+          },
+          "mean": {
+            "threshold": 4.419821262359619,
+            "threshold_reliable": true,
+            "n_val": 708,
+            "fpr": 0.011299435049295425,
+            "n_attack": 339,
+            "recall": 0.9941002726554871,
+            "auroc": 0.9979084134101868,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 315
+              },
+              "hydra": {
+                "windows": 21,
+                "flagged": 21
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        },
+        "spiral": {
+          "max": {
+            "threshold": 11.739202499389648,
+            "threshold_reliable": true,
+            "n_val": 464,
+            "fpr": 0.0,
+            "n_attack": 364,
+            "recall": 0.0,
+            "auroc": 0.998401403427124,
+            "per_type": {
+              "nikto": {
+                "windows": 338,
+                "flagged": 0
+              },
+              "hydra": {
+                "windows": 24,
+                "flagged": 0
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          },
+          "mean": {
+            "threshold": 4.781933307647705,
+            "threshold_reliable": true,
+            "n_val": 464,
+            "fpr": 0.01508620660752058,
+            "n_attack": 364,
+            "recall": 0.9780219793319702,
+            "auroc": 0.993670642375946,
+            "per_type": {
+              "nikto": {
+                "windows": 338,
+                "flagged": 334
+              },
+              "hydra": {
+                "windows": 24,
+                "flagged": 21
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        },
+        "insect": {
+          "max": {
+            "threshold": 11.80952262878418,
+            "threshold_reliable": true,
+            "n_val": 811,
+            "fpr": 0.0,
+            "n_attack": 349,
+            "recall": 0.0,
+            "auroc": 1.0,
+            "per_type": {
+              "nikto": {
+                "windows": 334,
+                "flagged": 0
+              },
+              "hydra": {
+                "windows": 12,
+                "flagged": 0
+              },
+              "upload": {
+                "windows": 2,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          },
+          "mean": {
+            "threshold": 8.190059661865234,
+            "threshold_reliable": true,
+            "n_val": 811,
+            "fpr": 0.0,
+            "n_attack": 349,
+            "recall": 0.9684813618659973,
+            "auroc": 0.9948805570602417,
+            "per_type": {
+              "nikto": {
+                "windows": 334,
+                "flagged": 329
+              },
+              "hydra": {
+                "windows": 12,
+                "flagged": 9
+              },
+              "upload": {
+                "windows": 2,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        },
+        "onion": {
+          "max": {
+            "threshold": 8.095690727233887,
+            "threshold_reliable": true,
+            "n_val": 377,
+            "fpr": 0.0,
+            "n_attack": 324,
+            "recall": 1.0,
+            "auroc": 1.0,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 316
+              },
+              "hydra": {
+                "windows": 6,
+                "flagged": 6
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 1
+              }
+            }
+          },
+          "mean": {
+            "threshold": 4.1908183097839355,
+            "threshold_reliable": true,
+            "n_val": 377,
+            "fpr": 0.01326259970664978,
+            "n_attack": 324,
+            "recall": 0.9969135522842407,
+            "auroc": 0.998690128326416,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 316
+              },
+              "hydra": {
+                "windows": 6,
+                "flagged": 6
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "0.05": {
+      "sigma": 0.05,
+      "C": 2.5,
+      "mean_auroc": 0.9963,
+      "mean_fpr": 0.0151,
+      "mean_recall": 0.9858,
+      "status": "Robust",
+      "site_metrics": {
+        "cup": {
+          "max": {
+            "threshold": 10.177560806274414,
+            "threshold_reliable": true,
+            "n_val": 708,
+            "fpr": 0.0,
+            "n_attack": 339,
+            "recall": 1.0,
+            "auroc": 1.0,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 316
+              },
+              "hydra": {
+                "windows": 21,
+                "flagged": 21
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 1
+              }
+            }
+          },
+          "mean": {
+            "threshold": 5.082655906677246,
+            "threshold_reliable": true,
+            "n_val": 708,
+            "fpr": 0.012711863964796066,
+            "n_attack": 339,
+            "recall": 0.991150438785553,
+            "auroc": 0.997775137424469,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 315
+              },
+              "hydra": {
+                "windows": 21,
+                "flagged": 21
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        },
+        "spiral": {
+          "max": {
+            "threshold": 13.260846138000488,
+            "threshold_reliable": true,
+            "n_val": 464,
+            "fpr": 0.0,
+            "n_attack": 364,
+            "recall": 0.0,
+            "auroc": 0.9986204504966736,
+            "per_type": {
+              "nikto": {
+                "windows": 338,
+                "flagged": 0
+              },
+              "hydra": {
+                "windows": 24,
+                "flagged": 0
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          },
+          "mean": {
+            "threshold": 5.381561756134033,
+            "threshold_reliable": true,
+            "n_val": 464,
+            "fpr": 0.019396550953388214,
+            "n_attack": 364,
+            "recall": 0.9725274443626404,
+            "auroc": 0.9922496676445007,
+            "per_type": {
+              "nikto": {
+                "windows": 338,
+                "flagged": 332
+              },
+              "hydra": {
+                "windows": 24,
+                "flagged": 21
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        },
+        "insect": {
+          "max": {
+            "threshold": 9.612710952758789,
+            "threshold_reliable": true,
+            "n_val": 811,
+            "fpr": 0.0,
+            "n_attack": 349,
+            "recall": 1.0,
+            "auroc": 1.0,
+            "per_type": {
+              "nikto": {
+                "windows": 334,
+                "flagged": 334
+              },
+              "hydra": {
+                "windows": 12,
+                "flagged": 12
+              },
+              "upload": {
+                "windows": 2,
+                "flagged": 2
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 1
+              }
+            }
+          },
+          "mean": {
+            "threshold": 6.387668609619141,
+            "threshold_reliable": true,
+            "n_val": 811,
+            "fpr": 0.009864364750683308,
+            "n_attack": 349,
+            "recall": 0.982807993888855,
+            "auroc": 0.9960358738899231,
+            "per_type": {
+              "nikto": {
+                "windows": 334,
+                "flagged": 332
+              },
+              "hydra": {
+                "windows": 12,
+                "flagged": 11
+              },
+              "upload": {
+                "windows": 2,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        },
+        "onion": {
+          "max": {
+            "threshold": 9.624862670898438,
+            "threshold_reliable": true,
+            "n_val": 377,
+            "fpr": 0.0,
+            "n_attack": 324,
+            "recall": 1.0,
+            "auroc": 1.0,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 316
+              },
+              "hydra": {
+                "windows": 6,
+                "flagged": 6
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 1
+              }
+            }
+          },
+          "mean": {
+            "threshold": 4.718327045440674,
+            "threshold_reliable": true,
+            "n_val": 377,
+            "fpr": 0.018567638471722603,
+            "n_attack": 324,
+            "recall": 0.9969135522842407,
+            "auroc": 0.9989520907402039,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 316
+              },
+              "hydra": {
+                "windows": 6,
+                "flagged": 6
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "0.1": {
+      "sigma": 0.1,
+      "C": 2.5,
+      "mean_auroc": 0.9967,
+      "mean_fpr": 0.0119,
+      "mean_recall": 0.9829,
+      "status": "Robust",
+      "site_metrics": {
+        "cup": {
+          "max": {
+            "threshold": 11.680925369262695,
+            "threshold_reliable": true,
+            "n_val": 708,
+            "fpr": 0.0,
+            "n_attack": 339,
+            "recall": 0.017699114978313446,
+            "auroc": 0.9998875260353088,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 2
+              },
+              "hydra": {
+                "windows": 21,
+                "flagged": 3
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          },
+          "mean": {
+            "threshold": 7.157032489776611,
+            "threshold_reliable": true,
+            "n_val": 708,
+            "fpr": 0.005649717524647713,
+            "n_attack": 339,
+            "recall": 0.9882006049156189,
+            "auroc": 0.999125063419342,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 315
+              },
+              "hydra": {
+                "windows": 21,
+                "flagged": 20
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        },
+        "spiral": {
+          "max": {
+            "threshold": 14.588154792785645,
+            "threshold_reliable": true,
+            "n_val": 464,
+            "fpr": 0.0,
+            "n_attack": 364,
+            "recall": 0.0,
+            "auroc": 0.9179732203483582,
+            "per_type": {
+              "nikto": {
+                "windows": 338,
+                "flagged": 0
+              },
+              "hydra": {
+                "windows": 24,
+                "flagged": 0
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          },
+          "mean": {
+            "threshold": 7.764064788818359,
+            "threshold_reliable": true,
+            "n_val": 464,
+            "fpr": 0.010775862261652946,
+            "n_attack": 364,
+            "recall": 0.9697802066802979,
+            "auroc": 0.9920424222946167,
+            "per_type": {
+              "nikto": {
+                "windows": 338,
+                "flagged": 332
+              },
+              "hydra": {
+                "windows": 24,
+                "flagged": 20
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        },
+        "insect": {
+          "max": {
+            "threshold": 13.473718643188477,
+            "threshold_reliable": true,
+            "n_val": 811,
+            "fpr": 0.0,
+            "n_attack": 349,
+            "recall": 0.0,
+            "auroc": 0.96144700050354,
+            "per_type": {
+              "nikto": {
+                "windows": 334,
+                "flagged": 0
+              },
+              "hydra": {
+                "windows": 12,
+                "flagged": 0
+              },
+              "upload": {
+                "windows": 2,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          },
+          "mean": {
+            "threshold": 7.679953098297119,
+            "threshold_reliable": true,
+            "n_val": 811,
+            "fpr": 0.025893958285450935,
+            "n_attack": 349,
+            "recall": 0.9799426794052124,
+            "auroc": 0.9966965913772583,
+            "per_type": {
+              "nikto": {
+                "windows": 334,
+                "flagged": 331
+              },
+              "hydra": {
+                "windows": 12,
+                "flagged": 11
+              },
+              "upload": {
+                "windows": 2,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        },
+        "onion": {
+          "max": {
+            "threshold": 11.279773712158203,
+            "threshold_reliable": true,
+            "n_val": 377,
+            "fpr": 0.0,
+            "n_attack": 324,
+            "recall": 0.9907407164573669,
+            "auroc": 0.9999344944953918,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 316
+              },
+              "hydra": {
+                "windows": 6,
+                "flagged": 5
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 0
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          },
+          "mean": {
+            "threshold": 6.949962615966797,
+            "threshold_reliable": true,
+            "n_val": 377,
+            "fpr": 0.005305039696395397,
+            "n_attack": 324,
+            "recall": 0.9938271641731262,
+            "auroc": 0.9990339875221252,
+            "per_type": {
+              "nikto": {
+                "windows": 316,
+                "flagged": 315
+              },
+              "hydra": {
+                "windows": 6,
+                "flagged": 6
+              },
+              "upload": {
+                "windows": 1,
+                "flagged": 1
+              },
+              "mail-curl": {
+                "windows": 1,
+                "flagged": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,599 @@
+{
+  "config": {
+    "source": "syslog",
+    "sites": [
+      "cup",
+      "insect",
+      "onion",
+      "spiral"
+    ],
+    "K": 4096,
+    "rounds": 15,
+    "local_epochs": 1,
+    "train_frac": 1.0,
+    "val_frac": 0.1,
+    "seed": 42,
+    "methods": [
+      "local",
+      "central",
+      "fed"
+    ],
+    "cold_start": null,
+    "tag": null
+  },
+  "round_val_loss": [
+    2.3723440170288086,
+    2.340435743331909,
+    2.188445806503296,
+    2.1036148071289062,
+    2.050920009613037,
+    1.9969892501831055,
+    1.9353346824645996,
+    1.9209229946136475,
+    1.8375451564788818,
+    1.7966947555541992,
+    1.7744216918945312,
+    1.727522373199463,
+    1.7083820104599,
+    1.6800787448883057,
+    1.6620655059814453
+  ],
+  "results": {
+    "local": {
+      "cup": {
+        "max": {
+          "threshold": 6.336315155029297,
+          "threshold_reliable": true,
+          "n_val": 787,
+          "fpr": 0.011435831896960735,
+          "n_attack": 3,
+          "recall": 1.0,
+          "auroc": 0.9991528987884521,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 2
+            }
+          }
+        },
+        "mean": {
+          "threshold": 2.2061314582824707,
+          "threshold_reliable": true,
+          "n_val": 787,
+          "fpr": 0.005082591902464628,
+          "n_attack": 3,
+          "recall": 0.3333333432674408,
+          "auroc": 0.9927996397018433,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 0
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 1
+            }
+          }
+        }
+      },
+      "insect": {
+        "max": {
+          "threshold": 6.999275207519531,
+          "threshold_reliable": true,
+          "n_val": 718,
+          "fpr": 0.019498607143759727,
+          "n_attack": 317,
+          "recall": 1.0,
+          "auroc": 0.998633623123169,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "nikto": {
+              "windows": 314,
+              "flagged": 314
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 2
+            }
+          }
+        },
+        "mean": {
+          "threshold": 2.0851712226867676,
+          "threshold_reliable": true,
+          "n_val": 718,
+          "fpr": 0.009749303571879864,
+          "n_attack": 317,
+          "recall": 1.0,
+          "auroc": 0.9999692440032959,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "nikto": {
+              "windows": 314,
+              "flagged": 314
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 2
+            }
+          }
+        }
+      },
+      "onion": {
+        "max": {
+          "threshold": 7.708919525146484,
+          "threshold_reliable": true,
+          "n_val": 431,
+          "fpr": 0.013921113684773445,
+          "n_attack": 3,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 2
+            }
+          }
+        },
+        "mean": {
+          "threshold": 3.119565963745117,
+          "threshold_reliable": true,
+          "n_val": 431,
+          "fpr": 0.002320185536518693,
+          "n_attack": 3,
+          "recall": 0.0,
+          "auroc": 0.9412219524383545,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 0
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 0
+            }
+          }
+        }
+      },
+      "spiral": {
+        "max": {
+          "threshold": 8.481643676757812,
+          "threshold_reliable": true,
+          "n_val": 386,
+          "fpr": 0.020725388079881668,
+          "n_attack": 312,
+          "recall": 1.0,
+          "auroc": 0.9874202609062195,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "nikto": {
+              "windows": 309,
+              "flagged": 309
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 2
+            }
+          }
+        },
+        "mean": {
+          "threshold": 3.135887384414673,
+          "threshold_reliable": true,
+          "n_val": 386,
+          "fpr": 0.010362694039940834,
+          "n_attack": 312,
+          "recall": 0.9935897588729858,
+          "auroc": 0.9997093677520752,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 0
+            },
+            "nikto": {
+              "windows": 309,
+              "flagged": 309
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 1
+            }
+          }
+        }
+      }
+    },
+    "central": {
+      "cup": {
+        "max": {
+          "threshold": 7.545041084289551,
+          "threshold_reliable": true,
+          "n_val": 787,
+          "fpr": 0.010165183804929256,
+          "n_attack": 3,
+          "recall": 1.0,
+          "auroc": 0.9983057975769043,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 2
+            }
+          }
+        },
+        "mean": {
+          "threshold": 2.3028647899627686,
+          "threshold_reliable": true,
+          "n_val": 787,
+          "fpr": 0.005082591902464628,
+          "n_attack": 3,
+          "recall": 0.3333333432674408,
+          "auroc": 0.9809402823448181,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 0
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 1
+            }
+          }
+        }
+      },
+      "insect": {
+        "max": {
+          "threshold": 7.476015090942383,
+          "threshold_reliable": true,
+          "n_val": 718,
+          "fpr": 0.01253481861203909,
+          "n_attack": 317,
+          "recall": 1.0,
+          "auroc": 0.9988005757331848,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "nikto": {
+              "windows": 314,
+              "flagged": 314
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 2
+            }
+          }
+        },
+        "mean": {
+          "threshold": 2.145589590072632,
+          "threshold_reliable": true,
+          "n_val": 718,
+          "fpr": 0.0041782730259001255,
+          "n_attack": 317,
+          "recall": 0.9936908483505249,
+          "auroc": 0.9997539520263672,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 0
+            },
+            "nikto": {
+              "windows": 314,
+              "flagged": 314
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 1
+            }
+          }
+        }
+      },
+      "onion": {
+        "max": {
+          "threshold": 6.825514793395996,
+          "threshold_reliable": true,
+          "n_val": 431,
+          "fpr": 0.009280742146074772,
+          "n_attack": 3,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 2
+            }
+          }
+        },
+        "mean": {
+          "threshold": 2.2184247970581055,
+          "threshold_reliable": true,
+          "n_val": 431,
+          "fpr": 0.002320185536518693,
+          "n_attack": 3,
+          "recall": 0.3333333432674408,
+          "auroc": 0.9775715470314026,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 0
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 1
+            }
+          }
+        }
+      },
+      "spiral": {
+        "max": {
+          "threshold": 9.422971725463867,
+          "threshold_reliable": true,
+          "n_val": 386,
+          "fpr": 0.015544041059911251,
+          "n_attack": 312,
+          "recall": 1.0,
+          "auroc": 0.9902849793434143,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "nikto": {
+              "windows": 309,
+              "flagged": 309
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 2
+            }
+          }
+        },
+        "mean": {
+          "threshold": 3.110159158706665,
+          "threshold_reliable": true,
+          "n_val": 386,
+          "fpr": 0.010362694039940834,
+          "n_attack": 312,
+          "recall": 0.9903846383094788,
+          "auroc": 0.9998422265052795,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 0
+            },
+            "nikto": {
+              "windows": 309,
+              "flagged": 309
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 0
+            }
+          }
+        }
+      }
+    },
+    "fed": {
+      "cup": {
+        "max": {
+          "threshold": 10.989057540893555,
+          "threshold_reliable": true,
+          "n_val": 787,
+          "fpr": 0.006353239994496107,
+          "n_attack": 3,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 2
+            }
+          }
+        },
+        "mean": {
+          "threshold": 2.7483978271484375,
+          "threshold_reliable": true,
+          "n_val": 787,
+          "fpr": 0.005082591902464628,
+          "n_attack": 3,
+          "recall": 0.6666666865348816,
+          "auroc": 0.9563744068145752,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 1
+            }
+          }
+        }
+      },
+      "insect": {
+        "max": {
+          "threshold": 13.046210289001465,
+          "threshold_reliable": true,
+          "n_val": 718,
+          "fpr": 0.0013927576364949346,
+          "n_attack": 317,
+          "recall": 0.037854891270399094,
+          "auroc": 0.9912304878234863,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 1
+            },
+            "nikto": {
+              "windows": 314,
+              "flagged": 9
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 2
+            }
+          }
+        },
+        "mean": {
+          "threshold": 2.940432071685791,
+          "threshold_reliable": true,
+          "n_val": 718,
+          "fpr": 0.011142061091959476,
+          "n_attack": 317,
+          "recall": 0.9936908483505249,
+          "auroc": 0.9998506307601929,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 0
+            },
+            "nikto": {
+              "windows": 314,
+              "flagged": 314
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 1
+            }
+          }
+        }
+      },
+      "onion": {
+        "max": {
+          "threshold": 18.17561149597168,
+          "threshold_reliable": true,
+          "n_val": 431,
+          "fpr": 0.0,
+          "n_attack": 3,
+          "recall": 0.0,
+          "auroc": 1.0,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 0
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 0
+            }
+          }
+        },
+        "mean": {
+          "threshold": 4.718276023864746,
+          "threshold_reliable": true,
+          "n_val": 431,
+          "fpr": 0.02552204206585884,
+          "n_attack": 3,
+          "recall": 0.0,
+          "auroc": 0.7378190159797668,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 0
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 0
+            }
+          }
+        }
+      },
+      "spiral": {
+        "max": {
+          "threshold": 16.838909149169922,
+          "threshold_reliable": true,
+          "n_val": 386,
+          "fpr": 0.0,
+          "n_attack": 312,
+          "recall": 0.0,
+          "auroc": 0.9055483341217041,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 0
+            },
+            "nikto": {
+              "windows": 309,
+              "flagged": 0
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 0
+            }
+          }
+        },
+        "mean": {
+          "threshold": 3.803215980529785,
+          "threshold_reliable": true,
+          "n_val": 386,
+          "fpr": 0.010362694039940834,
+          "n_attack": 312,
+          "recall": 0.9903846383094788,
+          "auroc": 0.9990285038948059,
+          "per_type": {
+            "nmap": {
+              "windows": 1,
+              "flagged": 0
+            },
+            "nikto": {
+              "windows": 309,
+              "flagged": 309
+            },
+            "upload": {
+              "windows": 2,
+              "flagged": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "sites": {
+    "cup": {
+      "train": 7082,
+      "val": 787,
+      "attack": 3
+    },
+    "insect": {
+      "train": 6457,
+      "val": 718,
+      "attack": 317
+    },
+    "onion": {
+      "train": 3876,
+      "val": 431,
+      "attack": 3
+    },
+    "spiral": {
+      "train": 3472,
+      "val": 386,
+      "attack": 312
+    }
+  }
+}

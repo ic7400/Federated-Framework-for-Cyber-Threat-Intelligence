@@ -1,0 +1,155 @@
+{
+  "config": {
+    "source": "access",
+    "sites": [
+      "cup",
+      "insect",
+      "onion",
+      "spiral"
+    ],
+    "K": 2048,
+    "rounds": 15,
+    "local_epochs": 2,
+    "conf_threshold": 0.7,
+    "save_global": true
+  },
+  "results": {
+    "cup": {
+      "total_windows": 839,
+      "overall_accuracy": 0.9868891537544696,
+      "confident_accuracy": 0.9963898916967509,
+      "coverage": 0.9904648390941597,
+      "routed_to_slm": 8,
+      "class_stats": {
+        "Benign (False Alarm)": {
+          "total": 500,
+          "correct": 494,
+          "accuracy": 0.988,
+          "routed_to_slm": 6
+        },
+        "Reconnaissance": {
+          "total": 316,
+          "correct": 315,
+          "accuracy": 0.9968354430379747,
+          "routed_to_slm": 0
+        },
+        "Credential Attack": {
+          "total": 21,
+          "correct": 19,
+          "accuracy": 0.9047619047619048,
+          "routed_to_slm": 2
+        },
+        "Exploit / Webshell": {
+          "total": 2,
+          "correct": 0,
+          "accuracy": 0.0,
+          "routed_to_slm": 0
+        }
+      }
+    },
+    "insect": {
+      "total_windows": 849,
+      "overall_accuracy": 0.7644287396937574,
+      "confident_accuracy": 0.8539473684210527,
+      "coverage": 0.8951707891637221,
+      "routed_to_slm": 89,
+      "class_stats": {
+        "Benign (False Alarm)": {
+          "total": 500,
+          "correct": 306,
+          "accuracy": 0.612,
+          "routed_to_slm": 86
+        },
+        "Reconnaissance": {
+          "total": 334,
+          "correct": 332,
+          "accuracy": 0.9940119760479041,
+          "routed_to_slm": 2
+        },
+        "Credential Attack": {
+          "total": 12,
+          "correct": 11,
+          "accuracy": 0.9166666666666666,
+          "routed_to_slm": 1
+        },
+        "Exploit / Webshell": {
+          "total": 3,
+          "correct": 0,
+          "accuracy": 0.0,
+          "routed_to_slm": 0
+        }
+      }
+    },
+    "onion": {
+      "total_windows": 824,
+      "overall_accuracy": 0.9927184466019418,
+      "confident_accuracy": 0.9963459196102314,
+      "coverage": 0.9963592233009708,
+      "routed_to_slm": 3,
+      "class_stats": {
+        "Benign (False Alarm)": {
+          "total": 500,
+          "correct": 497,
+          "accuracy": 0.994,
+          "routed_to_slm": 3
+        },
+        "Reconnaissance": {
+          "total": 316,
+          "correct": 315,
+          "accuracy": 0.9968354430379747,
+          "routed_to_slm": 0
+        },
+        "Credential Attack": {
+          "total": 6,
+          "correct": 6,
+          "accuracy": 1.0,
+          "routed_to_slm": 0
+        },
+        "Exploit / Webshell": {
+          "total": 2,
+          "correct": 0,
+          "accuracy": 0.0,
+          "routed_to_slm": 0
+        }
+      }
+    },
+    "spiral": {
+      "total_windows": 864,
+      "overall_accuracy": 0.9432870370370371,
+      "confident_accuracy": 0.9819277108433735,
+      "coverage": 0.9606481481481481,
+      "routed_to_slm": 34,
+      "class_stats": {
+        "Benign (False Alarm)": {
+          "total": 500,
+          "correct": 498,
+          "accuracy": 0.996,
+          "routed_to_slm": 2
+        },
+        "Reconnaissance": {
+          "total": 338,
+          "correct": 297,
+          "accuracy": 0.878698224852071,
+          "routed_to_slm": 32
+        },
+        "Credential Attack": {
+          "total": 24,
+          "correct": 20,
+          "accuracy": 0.8333333333333334,
+          "routed_to_slm": 0
+        },
+        "Exploit / Webshell": {
+          "total": 2,
+          "correct": 0,
+          "accuracy": 0.0,
+          "routed_to_slm": 0
+        }
+      }
+    }
+  },
+  "summary": {
+    "avg_coverage": 0.9606607499267502,
+    "avg_confident_acc": 0.9571527226428521,
+    "avg_overall_acc": 0.9218308442718015
+  }
+}

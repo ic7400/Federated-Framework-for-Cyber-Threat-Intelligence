@@ -1,0 +1,58 @@
+{
+    "cup": {
+        "access": {
+            "data": "data/AIT-LDS-v1_1_mail-cup/data/mail.cup.com-access.log",
+            "labels": "data/AIT-LDS-v1_1_mail-cup/labels/mail.cup.com-access-labels.log"
+        },
+        "auth": {
+            "data": "data/AIT-LDS-v1_1_mail-cup/data/auth.log",
+            "labels": "data/AIT-LDS-v1_1_mail-cup/labels/auth-labels.log"
+        },
+        "syslog": {
+            "data": "data/AIT-LDS-v1_1_mail-cup/data/syslog",
+            "labels": "data/AIT-LDS-v1_1_mail-cup/labels/syslog-labels"
+        }
+    },
+    "insect": {
+        "access": {
+            "data": "data/AIT-LDS-v1_1_mail-insect/data/mail.insect.com-access.log",
+            "labels": "data/AIT-LDS-v1_1_mail-insect/labels/mail.insect.com-access.log"
+        },
+        "auth": {
+            "data": "data/AIT-LDS-v1_1_mail-insect/data/auth.log",
+            "labels": "data/AIT-LDS-v1_1_mail-insect/labels/auth-labels.log"
+        },
+        "syslog": {
+            "data": "data/AIT-LDS-v1_1_mail-insect/data/syslog",
+            "labels": "data/AIT-LDS-v1_1_mail-insect/labels/syslog-labels"
+        }
+    },
+    "onion": {
+        "access": {
+            "data": "data/AIT-LDS-v1_1_mail-onion/data/mail.onion.com-access.log",
+            "labels": "data/AIT-LDS-v1_1_mail-onion/labels/mail.onion.com-access.log"
+        },
+        "auth": {
+            "data": "data/AIT-LDS-v1_1_mail-onion/data/auth.log",
+            "labels": "data/AIT-LDS-v1_1_mail-onion/labels/auth-labels.log"
+        },
+        "syslog": {
+            "data": "data/AIT-LDS-v1_1_mail-onion/data/syslog",
+            "labels": "data/AIT-LDS-v1_1_mail-onion/labels/syslog-labels"
+        }
+    },
+    "spiral": {
+        "access": {
+            "data": "data/AIT-LDS-v1_1_mail-spiral/data/mail.spiral.com-access.log",
+            "labels": "data/AIT-LDS-v1_1_mail-spiral/labels/mail.spiral.com-access.log"
+        },
+        "auth": {
+            "data": "data/AIT-LDS-v1_1_mail-spiral/data/auth.log",
+            "labels": "data/AIT-LDS-v1_1_mail-spiral/labels/auth-labels.log"
+        },
+        "syslog": {
+            "data": "data/AIT-LDS-v1_1_mail-spiral/data/syslog",
+            "labels": "data/AIT-LDS-v1_1_mail-spiral/labels/syslog-labels"
+        }
+    }
+}

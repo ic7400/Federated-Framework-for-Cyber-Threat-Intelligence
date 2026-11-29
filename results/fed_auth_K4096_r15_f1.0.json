@@ -1,0 +1,455 @@
+{
+  "config": {
+    "source": "auth",
+    "sites": [
+      "cup",
+      "insect",
+      "onion",
+      "spiral"
+    ],
+    "K": 4096,
+    "rounds": 15,
+    "local_epochs": 1,
+    "train_frac": 1.0,
+    "val_frac": 0.3,
+    "seed": 42,
+    "methods": [
+      "local",
+      "central",
+      "fed"
+    ],
+    "cold_start": null,
+    "tag": null
+  },
+  "round_val_loss": [
+    7.676183700561523,
+    7.092748641967773,
+    6.530917167663574,
+    6.032354354858398,
+    5.619894504547119,
+    5.2969207763671875,
+    5.051975727081299,
+    4.867984771728516,
+    4.7241315841674805,
+    4.576964855194092,
+    4.42546272277832,
+    4.2693352699279785,
+    4.100162506103516,
+    3.9338555335998535,
+    3.7545242309570312
+  ],
+  "results": {
+    "local": {
+      "cup": {
+        "max": {
+          "threshold": 8.610238075256348,
+          "threshold_reliable": true,
+          "n_val": 14,
+          "fpr": 0.0,
+          "n_attack": 15,
+          "recall": 0.0,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 15,
+              "flagged": 0
+            }
+          }
+        },
+        "mean": {
+          "threshold": 4.698586940765381,
+          "threshold_reliable": true,
+          "n_val": 14,
+          "fpr": 0.0,
+          "n_attack": 15,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 15,
+              "flagged": 15
+            }
+          }
+        }
+      },
+      "insect": {
+        "max": {
+          "threshold": 9.310914993286133,
+          "threshold_reliable": true,
+          "n_val": 14,
+          "fpr": 0.0,
+          "n_attack": 10,
+          "recall": 0.0,
+          "auroc": 0.9642857313156128,
+          "per_type": {
+            "hydra": {
+              "windows": 10,
+              "flagged": 0
+            }
+          }
+        },
+        "mean": {
+          "threshold": 4.878809928894043,
+          "threshold_reliable": true,
+          "n_val": 14,
+          "fpr": 0.0,
+          "n_attack": 10,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 10,
+              "flagged": 10
+            }
+          }
+        }
+      },
+      "onion": {
+        "max": {
+          "threshold": 8.097513198852539,
+          "threshold_reliable": true,
+          "n_val": 15,
+          "fpr": 0.0,
+          "n_attack": 5,
+          "recall": 0.0,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 5,
+              "flagged": 0
+            }
+          }
+        },
+        "mean": {
+          "threshold": 4.693448066711426,
+          "threshold_reliable": true,
+          "n_val": 15,
+          "fpr": 0.0,
+          "n_attack": 5,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 5,
+              "flagged": 5
+            }
+          }
+        }
+      },
+      "spiral": {
+        "max": {
+          "threshold": 7.463625431060791,
+          "threshold_reliable": true,
+          "n_val": 14,
+          "fpr": 0.0,
+          "n_attack": 14,
+          "recall": 0.0,
+          "auroc": 0.9948979616165161,
+          "per_type": {
+            "hydra": {
+              "windows": 14,
+              "flagged": 0
+            }
+          }
+        },
+        "mean": {
+          "threshold": 4.615076065063477,
+          "threshold_reliable": true,
+          "n_val": 14,
+          "fpr": 0.0714285746216774,
+          "n_attack": 14,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 14,
+              "flagged": 14
+            }
+          }
+        }
+      }
+    },
+    "central": {
+      "cup": {
+        "max": {
+          "threshold": 8.90158462524414,
+          "threshold_reliable": true,
+          "n_val": 14,
+          "fpr": 0.0,
+          "n_attack": 15,
+          "recall": 0.0,
+          "auroc": 0.9285714030265808,
+          "per_type": {
+            "hydra": {
+              "windows": 15,
+              "flagged": 0
+            }
+          }
+        },
+        "mean": {
+          "threshold": 2.5253381729125977,
+          "threshold_reliable": true,
+          "n_val": 14,
+          "fpr": 0.0,
+          "n_attack": 15,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 15,
+              "flagged": 15
+            }
+          }
+        }
+      },
+      "insect": {
+        "max": {
+          "threshold": 10.132306098937988,
+          "threshold_reliable": true,
+          "n_val": 14,
+          "fpr": 0.0,
+          "n_attack": 10,
+          "recall": 0.0,
+          "auroc": 0.9071428775787354,
+          "per_type": {
+            "hydra": {
+              "windows": 10,
+              "flagged": 0
+            }
+          }
+        },
+        "mean": {
+          "threshold": 2.8702588081359863,
+          "threshold_reliable": true,
+          "n_val": 14,
+          "fpr": 0.0,
+          "n_attack": 10,
+          "recall": 0.8999999761581421,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 10,
+              "flagged": 9
+            }
+          }
+        }
+      },
+      "onion": {
+        "max": {
+          "threshold": 9.043054580688477,
+          "threshold_reliable": true,
+          "n_val": 15,
+          "fpr": 0.0,
+          "n_attack": 5,
+          "recall": 0.0,
+          "auroc": 0.8666666746139526,
+          "per_type": {
+            "hydra": {
+              "windows": 5,
+              "flagged": 0
+            }
+          }
+        },
+        "mean": {
+          "threshold": 2.88668155670166,
+          "threshold_reliable": true,
+          "n_val": 15,
+          "fpr": 0.0,
+          "n_attack": 5,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 5,
+              "flagged": 5
+            }
+          }
+        }
+      },
+      "spiral": {
+        "max": {
+          "threshold": 6.606582164764404,
+          "threshold_reliable": true,
+          "n_val": 14,
+          "fpr": 0.0,
+          "n_attack": 14,
+          "recall": 0.0,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 14,
+              "flagged": 0
+            }
+          }
+        },
+        "mean": {
+          "threshold": 2.422666072845459,
+          "threshold_reliable": true,
+          "n_val": 14,
+          "fpr": 0.0714285746216774,
+          "n_attack": 14,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 14,
+              "flagged": 14
+            }
+          }
+        }
+      }
+    },
+    "fed": {
+      "cup": {
+        "max": {
+          "threshold": 8.178779602050781,
+          "threshold_reliable": true,
+          "n_val": 14,
+          "fpr": 0.0,
+          "n_attack": 15,
+          "recall": 0.0,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 15,
+              "flagged": 0
+            }
+          }
+        },
+        "mean": {
+          "threshold": 4.278833866119385,
+          "threshold_reliable": true,
+          "n_val": 14,
+          "fpr": 0.0,
+          "n_attack": 15,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 15,
+              "flagged": 15
+            }
+          }
+        }
+      },
+      "insect": {
+        "max": {
+          "threshold": 8.872503280639648,
+          "threshold_reliable": true,
+          "n_val": 14,
+          "fpr": 0.0,
+          "n_attack": 10,
+          "recall": 0.0,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 10,
+              "flagged": 0
+            }
+          }
+        },
+        "mean": {
+          "threshold": 4.522117614746094,
+          "threshold_reliable": true,
+          "n_val": 14,
+          "fpr": 0.0,
+          "n_attack": 10,
+          "recall": 0.8999999761581421,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 10,
+              "flagged": 9
+            }
+          }
+        }
+      },
+      "onion": {
+        "max": {
+          "threshold": 7.912670612335205,
+          "threshold_reliable": true,
+          "n_val": 15,
+          "fpr": 0.0,
+          "n_attack": 5,
+          "recall": 0.0,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 5,
+              "flagged": 0
+            }
+          }
+        },
+        "mean": {
+          "threshold": 4.433010578155518,
+          "threshold_reliable": true,
+          "n_val": 15,
+          "fpr": 0.0,
+          "n_attack": 5,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 5,
+              "flagged": 5
+            }
+          }
+        }
+      },
+      "spiral": {
+        "max": {
+          "threshold": 7.127798557281494,
+          "threshold_reliable": true,
+          "n_val": 14,
+          "fpr": 0.0,
+          "n_attack": 14,
+          "recall": 0.9285714030265808,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 14,
+              "flagged": 13
+            }
+          }
+        },
+        "mean": {
+          "threshold": 4.197283744812012,
+          "threshold_reliable": true,
+          "n_val": 14,
+          "fpr": 0.0714285746216774,
+          "n_attack": 14,
+          "recall": 1.0,
+          "auroc": 1.0,
+          "per_type": {
+            "hydra": {
+              "windows": 14,
+              "flagged": 14
+            }
+          }
+        }
+      }
+    }
+  },
+  "sites": {
+    "cup": {
+      "train": 31,
+      "val": 14,
+      "attack": 15
+    },
+    "insect": {
+      "train": 32,
+      "val": 14,
+      "attack": 10
+    },
+    "onion": {
+      "train": 32,
+      "val": 15,
+      "attack": 5
+    },
+    "spiral": {
+      "train": 31,
+      "val": 14,
+      "attack": 14
+    }
+  }
+}

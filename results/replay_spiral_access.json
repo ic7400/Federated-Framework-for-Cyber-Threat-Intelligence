@@ -1,0 +1,220 @@
+{
+  "stats": {
+    "total": 6,
+    "flagged": 3,
+    "clean": 3,
+    "true_positives": 3,
+    "false_positives": 0,
+    "true_negatives": 3,
+    "false_negatives": 0,
+    "classes": {
+      "Benign (False Alarm)": 0,
+      "Reconnaissance": 3,
+      "Credential Attack": 0,
+      "Exploit / Webshell": 0,
+      "Unknown / Abstained": 0
+    },
+    "slm_routed": 0
+  },
+  "incidents": [
+    {
+      "incident_id": "INC-SPIRAL-066040",
+      "timestamp": "2026-11-24T11:38:43.242112Z",
+      "organization": "spiral",
+      "source": "access",
+      "window_range": {
+        "start_line": 66040,
+        "end_line": 66060
+      },
+      "anomaly_score": 11.6428,
+      "threshold": 3.7255,
+      "triage_class": "Reconnaissance",
+      "severity": "MEDIUM",
+      "entities": {
+        "attacker_ips": [
+          "192.168.10.81"
+        ],
+        "target_users": [],
+        "accessed_uris": [
+          "/",
+          "/cgi-exe/",
+          "/cgi-home/",
+          "/cgi-local/",
+          "/cgi-perl/",
+          "/cgi-sys/",
+          "/cgi-win/",
+          "/cgibin/",
+          "/cgis/",
+          "/clientaccesspolicy.xml",
+          "/crossdomain.xml",
+          "/fcgi-bin/",
+          "/htbin/",
+          "/robots.txt",
+          "/scgi-bin/",
+          "/scripts/",
+          "/~root"
+        ]
+      },
+      "explanation": {
+        "site": "spiral",
+        "source": "access",
+        "triage_category": "Reconnaissance",
+        "threat_hypothesis": "Observed automated vulnerability scanning probing sensitive web routes and traversal vectors targeting `/cgi-sys/`. The anomalous burst of client-side error responses (400/404) highlights systematic reconnaissance consistent with tools like Nikto attempting to map exposed endpoints.",
+        "mitre_technique": "T1595",
+        "mitre_technique_name": "Active Scanning",
+        "mitre_tactic": "Reconnaissance",
+        "all_matched_techniques": [
+          "T1595"
+        ],
+        "suspect_log_lines": [
+          "192.168.10.81 - - [04/Mar/2020:18:01:57 +0000] \"GET /cgi-sys/ HTTP/1.1\" 302 650 \"-\" \"Mozilla/5.00 (Nikto/2.1.5) (Evasions:None) (Test:cgi dir check)\"",
+          "192.168.10.81 - - [04/Mar/2020:18:01:57 +0000] \"GET /cgi-local/ HTTP/1.1\" 302 652 \"-\" \"Mozilla/5.00 (Nikto/2.1.5) (Evasions:None) (Test:cgi dir check)\"",
+          "192.168.10.81 - - [04/Mar/2020:18:01:57 +0000] \"GET /htbin/ HTTP/1.1\" 302 648 \"-\" \"Mozilla/5.00 (Nikto/2.1.5) (Evasions:None) (Test:cgi dir check)\""
+        ],
+        "engine": "Local SLM (LLaMA-3.2)"
+      },
+      "dry_run_playbook": [
+        "# --- Phase 1: Network Containment ---",
+        "iptables -A INPUT -s 192.168.10.81 -j DROP",
+        "ufw insert 1 deny from 192.168.10.81 to any comment 'FedSec-AI Auto-Block'"
+      ],
+      "status": "CONTAINMENT_RECOMMENDED"
+    },
+    {
+      "incident_id": "INC-SPIRAL-072340",
+      "timestamp": "2026-11-24T11:38:43.331427Z",
+      "organization": "spiral",
+      "source": "access",
+      "window_range": {
+        "start_line": 72340,
+        "end_line": 72360
+      },
+      "anomaly_score": 11.6408,
+      "threshold": 3.7255,
+      "triage_class": "Reconnaissance",
+      "severity": "MEDIUM",
+      "entities": {
+        "attacker_ips": [
+          "192.168.10.81"
+        ],
+        "target_users": [],
+        "accessed_uris": [
+          "/admin-console",
+          "/balancer-manager",
+          "/help.php",
+          "/jk-status",
+          "/maint.asp",
+          "/maint.aspx",
+          "/maint/",
+          "/maintenance.asp",
+          "/maintenance.aspx",
+          "/sdk/%2E%2E/%2E%2E/%2E%2E/%2E%2E/%2E%2E/%2E%2E/etc/vmware/hostd/vmInventory.xml",
+          "/services/ajax.php/horde/imple",
+          "/servlets-examples/",
+          "/test.asp",
+          "/test.aspx",
+          "/test.php",
+          "/webmail/src/configtest.php",
+          "/wordpress/",
+          "/yonetim.html",
+          "/yonetim.php"
+        ]
+      },
+      "explanation": {
+        "site": "spiral",
+        "source": "access",
+        "triage_category": "Reconnaissance",
+        "threat_hypothesis": "Observed automated vulnerability scanning probing sensitive web routes and traversal vectors targeting `/yonetim.html`. The anomalous burst of client-side error responses (400/404) highlights systematic reconnaissance consistent with tools like Nikto attempting to map exposed endpoints.",
+        "mitre_technique": "T1595",
+        "mitre_technique_name": "Active Scanning",
+        "mitre_tactic": "Reconnaissance",
+        "all_matched_techniques": [
+          "T1595"
+        ],
+        "suspect_log_lines": [
+          "192.168.10.81 - - [04/Mar/2020:18:15:33 +0000] \"GET /yonetim.html HTTP/1.1\" 302 652 \"-\" \"Mozilla/5.00 (Nikto/2.1.5) (Evasions:None) (Test:006421)\"",
+          "192.168.10.81 - - [04/Mar/2020:18:15:33 +0000] \"GET /yonetim.php HTTP/1.1\" 302 651 \"-\" \"Mozilla/5.00 (Nikto/2.1.5) (Evasions:None) (Test:006422)\"",
+          "192.168.10.81 - - [04/Mar/2020:18:15:34 +0000] \"GET /test.aspx HTTP/1.1\" 302 649 \"-\" \"Mozilla/5.00 (Nikto/2.1.5) (Evasions:None) (Test:006424)\""
+        ],
+        "engine": "Local SLM (LLaMA-3.2)"
+      },
+      "dry_run_playbook": [
+        "# --- Phase 1: Network Containment ---",
+        "iptables -A INPUT -s 192.168.10.81 -j DROP",
+        "ufw insert 1 deny from 192.168.10.81 to any comment 'FedSec-AI Auto-Block'"
+      ],
+      "status": "CONTAINMENT_RECOMMENDED"
+    },
+    {
+      "incident_id": "INC-SPIRAL-066940",
+      "timestamp": "2026-11-24T11:38:43.408024Z",
+      "organization": "spiral",
+      "source": "access",
+      "window_range": {
+        "start_line": 66940,
+        "end_line": 66960
+      },
+      "anomaly_score": 11.6428,
+      "threshold": 3.7255,
+      "triage_class": "Reconnaissance",
+      "severity": "MEDIUM",
+      "entities": {
+        "attacker_ips": [
+          "192.168.10.81"
+        ],
+        "target_users": [
+          "0"
+        ],
+        "accessed_uris": [
+          "/Mem/dynaform/Login.htm",
+          "/Program%20Files/",
+          "/isapi/count.pl",
+          "/krysalis/",
+          "/logjam/showhits.php",
+          "/manual.php",
+          "/mods/apage/apage.cgi",
+          "/modules.php",
+          "/ncl_items.html",
+          "/ncl_items.shtml",
+          "/nuke/modules.php",
+          "/perl/-e%20%22system('cat%20/etc/passwd');\\\\%22",
+          "/phpnuke/html/.php",
+          "/phpnuke/modules.php",
+          "/pls/simpledad/admin_/dadentries.htm",
+          "/pp.php",
+          "/servlet/allaire.jrun.ssi.SSIFilter",
+          "/smssend.php",
+          "/soapdocs/ReleaseNotes.html",
+          "/ssdefs/siteseed.dtd"
+        ]
+      },
+      "explanation": {
+        "site": "spiral",
+        "source": "access",
+        "triage_category": "Reconnaissance",
+        "threat_hypothesis": "Observed automated vulnerability scanning probing sensitive web routes and traversal vectors targeting `/soapdocs/ReleaseNotes.html`. The anomalous burst of client-side error responses (400/404) highlights systematic reconnaissance consistent with tools like Nikto attempting to map exposed endpoints.",
+        "mitre_technique": "T1595",
+        "mitre_technique_name": "Active Scanning",
+        "mitre_tactic": "Reconnaissance",
+        "all_matched_techniques": [
+          "T1595"
+        ],
+        "suspect_log_lines": [
+          "192.168.10.81 - - [04/Mar/2020:18:03:59 +0000] \"GET /soapdocs/ReleaseNotes.html HTTP/1.1\" 302 668 \"-\" \"Mozilla/5.00 (Nikto/2.1.5) (Evasions:None) (Test:001151)\"",
+          "192.168.10.81 - - [04/Mar/2020:18:03:59 +0000] \"GET /ssdefs/siteseed.dtd HTTP/1.1\" 302 661 \"-\" \"Mozilla/5.00 (Nikto/2.1.5) (Evasions:None) (Test:001152)\"",
+          "192.168.10.81 - - [04/Mar/2020:18:04:00 +0000] \"GET /servlet/allaire.jrun.ssi.SSIFilter HTTP/1.1\" 302 676 \"-\" \"Mozilla/5.00 (Nikto/2.1.5) (Evasions:None) (Test:001153)\""
+        ],
+        "engine": "Local SLM (LLaMA-3.2)"
+      },
+      "dry_run_playbook": [
+        "# --- Phase 1: Network Containment ---",
+        "iptables -A INPUT -s 192.168.10.81 -j DROP",
+        "ufw insert 1 deny from 192.168.10.81 to any comment 'FedSec-AI Auto-Block'",
+        "\n# --- Phase 2: Identity & Credential Quarantine ---",
+        "passwd -l 0   # Lock account password",
+        "pkill -u 0    # Terminate active sessions"
+      ],
+      "status": "CONTAINMENT_RECOMMENDED"
+    }
+  ]
+}

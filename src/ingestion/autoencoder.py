@@ -46,10 +46,12 @@ class LogAutoencoder(nn.Module):
         dim_feedforward: int = 128,
         bottleneck_dim: int = 32,
         dropout: float = 0.1,
+        tie_weights: bool = False,
     ):
         super().__init__()
         self.window_size = window_size
         self.d_model = d_model
+        self.tie_weights = tie_weights
 
         self.token_embedding = nn.Embedding(vocab_size, d_model, padding_idx=0)
         self.pos_encoding = PositionalEncoding(d_model, max_len=window_size + 1)
@@ -78,6 +80,8 @@ class LogAutoencoder(nn.Module):
         self.decoder = nn.TransformerDecoder(decoder_layer, num_layers=num_decoder_layers)
 
         self.output_head = nn.Linear(d_model, vocab_size)
+        if tie_weights:
+            self.output_head.weight = self.token_embedding.weight
 
     def encode(self, template_ids: torch.Tensor) -> torch.Tensor:
         """template_ids: (batch, window_size) -> bottleneck: (batch, bottleneck_dim)"""

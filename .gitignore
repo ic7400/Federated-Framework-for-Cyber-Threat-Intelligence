@@ -10,9 +10,22 @@ env/
 ENV/
 
 # Raw Log Datasets (Large binary/text logs & unmasked data)
-data/mail.cup.com/
-data/mail.cup.com-labels/
+data/
 *.log
+syslog*
+
+# College reference template document (2.7 MB)
+Project Report Structure.docx
+
+# Academic Report Documents & Generator Pipeline
+*.docx
+*.doc
+*.pdf
+generate_nba_report.py
+nba_report_sections/
+figures.py
+report_figs/
+CLAUDE.md
 
 # Generated Pipeline & Data Artifacts (Re-creatable outputs)
 data/artifacts/
